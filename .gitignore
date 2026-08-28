@@ -1,0 +1,18 @@
+# .NET build outputs
+bin/
+obj/
+dist/
+
+# IDE and user-local files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Runtime settings and logs
+gta6-presence.json
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
